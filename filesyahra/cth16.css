@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fff5f7;
+    color: #444;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Judul Utama */
+h1 {
+    text-align: center;
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+body > p:first-of-type {
+    text-align: center;
+    color: #888;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Garis pemisah disembunyikan, diganti card */
+hr {
+    border: none;
+    margin: 10px 0;
+}
+
+/* Setiap bunga jadi Card */
+h2 {
+    background: white;
+    color: #d63384;
+    padding: 20px 20px 0 20px;
+    border-radius: 15px 15px 0 0;
+    max-width: 600px;
+    margin: 25px auto 0 auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Biar gambar & teks ikut masuk card */
+h2 + img,
+h2 + img + p,
+h2 + img + p + p,
+h2 + img + p + p + p {
+    background: white;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: block;
+}
+
+h2 + img {
+    width: 100%;
+    max-width: 560px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+h2 + img + p {
+    padding-top: 15px;
+}
+
+h2 + img + p + p + p {
+    padding-bottom: 20px;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+h2 + img + p + p + p {
+    color: #666;
+}
+
+/* Warna beda tiap bunga */
+h2:nth-of-type(1) { color: #e83e8c; }
+h2:nth-of-type(2) { color: #7b61c9; }
+h2:nth-of-type(3) { color: #ff8fab; }
+h2:nth-of-type(4) { color: #e63946; }
+h2:nth-of-type(5) { color: #ff8fa3; }
+
+/* Footer */
+body > p:last-of-type {
+    text-align: center;
+    margin-top: 35px;
+    color: #aaa;
+    font-weight: bold;
+}
